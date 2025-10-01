@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 - PROJECT</title>
+    <style>
+    body {
+        background-image: url(https://i.pinimg.com/1200x/aa/68/b9/aa68b9419cb9c664559259f150ca6009.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: Georgia, serif;
+        margin: 0;
+        padding: 0;
+        color: #222;
+}
+
+                /* NAVBAR */
+    .navbar {
+        background-color: #a0bff0;
+        font-size: 20px;
+        border-radius: 15px;
+        padding: 15px 30px;
+        width: 60%;
+        margin: 40px auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .navbar-brand {
+        color: white;
+        font-weight: bold;
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 25px;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 6px 12px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+    }
+
+    .navbar a:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+        border: 2px solid white;
+    }
+
+                /* MAIN CONTAINER */
+    .container {
+        background: rgba(173, 216, 230, 0.9); /* transparent lightblue */
+        font-size: 20px;
+        text-align: center;
+        border-radius: 25px;
+        padding: 20px;
+        width: 55%;
+        margin: 40px auto;
+        box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.2);
+    }
+                /* HEADER */
+    #header {
+        background-color: #a0bff0;
+        font-size: 20px;
+        border-radius: 15px;
+        padding: 15px 30px;
+        width: 60%;
+        margin: 40px auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+                /* TABLE STYLING */
+    .product-table {
+        width: 80%;
+        margin: 30px auto;
+        border-collapse: collapse;
+        border-radius: 15px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.9);
+        box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .product-table th {
+        background-color: #cce5ff;
+        font-size: 20px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .product-table td {
+        padding: 15px;
+        font-size: 18px;
+        background-color: #ffffff;
+        border-bottom: 1px solid #ddd;
+        transition: background-color 0.3s;
+        text-align: center;
+    }
+
+    /*highlights the hover effect on the table*/
+    .product-table tr:hover td {
+        background-color: #e0f0ff;
+    }
+
+                /* FOOTER CONTAINER */
+    .container2{
+        background-color: #a0d8ef;
+        font-size: 22px;
+        text-align: center;
+        border-radius: 25px;
+        padding: 15px;
+        width: 50%;
+        margin: 50px auto;
+        box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    #footer{
+        background-color: #a0bff0;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 15px;
+        padding: 15px 30px;
+        width: 60%;
+        margin: 40px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">RRC Raunts</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="form.html">Order Form</a>
+            <a href="info.html">Contacts</a>
+        </div>
+    </nav>
+
+    <!-- HEADER INJECTED BY PYTHON -->
+    <div id="header" class="header-box"></div>
+
+    <!-- MENU -->
+    <table class="table table-hover product-table">
+        <thead>
+            <tr>
+                <th>Products</th>
+                <th>Price (₱)</th>
+                <th>Ratings</th>
+            </tr>
+            <tr>
+                <td>Adobo</td>
+                <td>₱150</td>
+                <td>10/10</td>
+            </tr>
+            <tr>
+                <td>Utan Bisaya</td>
+                <td>₱80</td>
+                <td>9/10</td>
+            </tr>
+            <tr>
+                <td>Lechon Kawali</td>
+                <td>₱215</td>
+                <td>11/10</td>
+            </tr>
+            <tr>
+                <td>Pancit-bihon</td>
+                <td>₱130</td>
+                <td>8/10</td>
+            </tr>
+            <tr>
+                <td>Kare-Kare</td>
+                <td>₱215</td>
+                <td>9/10</td>
+            </tr>
+        </thead>
+        <tbody id="menu"></tbody>
+    </table>
+
+    <!-- FOOTER INJECTED BY PYTHON -->
+    <div id="footer" class="footer-box"></div>
+
+    <!-- LOAD PYTHON -->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
