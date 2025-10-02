@@ -12,8 +12,9 @@ display(owner_name, target="header")
 year_established = 2025
 #display the year the business was established/found.
 #the f string is just used to format the entire phrase properly.
-display(f"Est: {year_established}", target="header")
+display(f"Est. {year_established}", target="header")
 
 business_hours = "Opening Hours: 8:00 AM - 12:00 AM"
 #display the resto's opening hours in the HTML file with the id="footer"
+
 display(business_hours, target="footer")
